@@ -1,0 +1,90 @@
+
+    body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  width: 320px;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  color: #212155;
+}
+
+.role-toggle {
+  display: flex;
+  background: #f0f0f0;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.role-toggle button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-weight: bold;
+  color: #333;
+}
+
+.role-toggle .active {
+  background: white;
+  color: black;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.qr-text {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.submit-btn {
+  background: #ff694a;
+  border: none;
+  color: white;
+  padding: 10px 0;
+  width: 100%;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.top-link {
+  font-size: 12px;
+  text-align: right;
+  margin-bottom: 10px;
+  color: #e64c2f;
+  text-decoration: none;
+  display: block;
+}
+
+.lang-select {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 14px;
+  color: #444;
+}
